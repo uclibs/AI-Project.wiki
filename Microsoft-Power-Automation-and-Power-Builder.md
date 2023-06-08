@@ -1,7 +1,7 @@
 AI Projects can leverage PowerAutomation from Microsoft to determine the Title, Author, and Date of works submitted.
 
-Power Automate ([https://powerautomate.microsoft.com/](https://powerautomate.microsoft.com/)) requires credits that can be requested from UC DTS.
-AI Builder
+Power Automate ([https://powerautomate.microsoft.com/](https://powerautomate.microsoft.com/)) requires credits that can be requested from UC DTS.  
+AI Builder  
 
 1. AI Models
 The first step is to create a model.  Microsoft provides various templates to start with model creation.
@@ -17,10 +17,10 @@ The second step is to to define a training corpus.  I chose 10 ETD pdfs since ea
 
 <img width="479" alt="Screen Shot 2023-06-08 at 12 27 18 PM" src="https://github.com/uclibs/AI-Project/assets/5084562/eafd1ac0-9d43-4d2e-b856-a3ca02850ec1">
 
-Once you have trained your Model, you can do a quick test.
+Once you have trained your Model, you can do a quick test.  
 
-3. My Flows and Cloud Flows
-The third step is to create a workflow that will use our model when triggered.  I chose to Manually trigger a workflow.  These workflows are useful in that they completely integrate with all of the Microsoft products.
+3. My Flows and Cloud Flows. 
+The third step is to create a workflow that will use our model when triggered.  I chose to Manually trigger a workflow.  These workflows are useful in that they completely integrate with all of the Microsoft products.  
 
 <img width="503" alt="Screen Shot 2023-06-08 at 12 34 19 PM" src="https://github.com/uclibs/AI-Project/assets/5084562/f0b0f9f1-cc29-4480-87e9-5331bd83dcbf">
 
