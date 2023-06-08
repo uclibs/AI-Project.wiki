@@ -1,6 +1,6 @@
 AI Projects can leverage PowerAutomation from Microsoft to determine the Title, Author, and Date of works submitted.
 
-Power Automate ([https://powerautomate.microsoft.com/](https://powerautomate.microsoft.com/))
+Power Automate ([https://powerautomate.microsoft.com/](https://powerautomate.microsoft.com/)) requires credits that can be requested from UC DTS.
 AI Builder
 
 1. AI Models
